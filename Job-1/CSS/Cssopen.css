@@ -1,0 +1,140 @@
+
+ /* X-Large devices  */
+ @media (max-width: 1399.98px) {  }
+ 
+ /* Small devices  */
+ @media (max-width: 767.98px) {  }
+ 
+ /* Medium devices  */
+ @media (max-width: 991.98px) {  }
+ 
+ /* Large devices  */
+ @media (max-width: 1199.98px) {  }
+ 
+ /* X-Small devices */
+@media (max-width: 575.98px) {
+    .navbarResponsive{
+        text-align: center;
+        
+    }
+    .one{
+        text-align: center !important;
+    }
+    .row{
+        margin: 0 auto !important;
+    }
+    /* .card{
+        background-image: url(../image/Beans2.png);
+        padding: 200px 0;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        position: relative;
+        color: white;
+        font-size: 20px;
+        text-align: center;
+    } */
+  }
+  
+   .bannersize{
+            font-size: 50px !important;
+        }
+        .bannerimg{
+            background-color: url(/imag/iemag2.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        .bannerimg2{
+            background-color: url(/imag/imag21.png);
+             background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        .bannerimg3{
+            background-color: url(/imag/image22.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        .overlay{
+            background-color: rgba(0, 0, 0, 0.692);
+            padding-top: 200px;
+            padding-bottom: 200px;
+        }
+        /* X-Small devices */
+@media (max-width: 575.98px) {
+    .navbarResponsive{
+        text-align: center;
+        
+    }
+    .left{
+            text-align: center;
+        }
+        .left h1{
+            padding-right: 0 !important;
+            font-size: 30px !important;
+             /* align-items: center;
+            justify-content:  center; */
+        }
+    .parentbutton{
+            display: flex;
+            align-items: center;
+            justify-content:  center;
+            margin: 0 auto !important;
+            column-gap: 10px;
+           
+        }
+    .parentbutton button{
+            padding: 10px !important;
+        }
+        /* .bannerSection{
+            margin-top: 10px !important;
+        } */
+    .rowopen{
+            text-align: center;
+            align-items: center !important;
+        }
+    .card1{
+            margin: 0 auto !important;
+           margin-bottom: 10px !important;
+        }
+    .card2{
+            margin: 0 auto !important;
+           margin-bottom: 10px !important;
+    }
+    .card3{
+            margin: 0 auto !important;
+           margin-bottom: 10px !important;
+    }
+    /* .rowne{
+        margin: 0 auto !important;
+           margin-bottom: 10px !important;
+    } */
+     .overrow{
+        margin: 0 auto !important;
+         margin-bottom: 10px !important;
+     }
+    .logo1 svg{
+        
+        width: 170px;
+
+    } 
+    .logo2 svg{
+        width: 170px;
+
+    }
+    .logo3 svg{
+        width: 170px;
+
+    }
+    .logo4 svg{
+        width: 170px;
+
+    }
+    .upcont{
+         margin: 0 auto !important;
+         margin-bottom: 10px !important;
+    }
+
+ }
